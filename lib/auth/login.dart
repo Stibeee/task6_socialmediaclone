@@ -1,4 +1,4 @@
-import 'package:activity_4/socialmedia.dart';
+import 'package:task6_socialmedia/socialmedia.dart';
 import 'package:flutter/material.dart';
 
 class LoginForm extends StatefulWidget {

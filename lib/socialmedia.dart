@@ -1,8 +1,8 @@
-import 'package:activity_4/model/userdata.dart';
-import 'package:activity_4/views/friendlist.dart';
-import 'package:activity_4/views/infoheader.dart';
-import 'package:activity_4/views/mainheader.dart';
-import 'package:activity_4/views/postlist.dart';
+import 'package:task6_socialmedia/model/userdata.dart';
+import 'package:task6_socialmedia/views/friendlist.dart';
+import 'package:task6_socialmedia/views/infoheader.dart';
+import 'package:task6_socialmedia/views/mainheader.dart';
+import 'package:task6_socialmedia/views/postlist.dart';
 import 'package:flutter/material.dart';
 
 class Socialmedia extends StatefulWidget {

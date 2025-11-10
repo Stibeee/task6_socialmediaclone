@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:activity_4/model/userdata.dart';
+import 'package:task6_socialmedia/model/userdata.dart';
 
 class Infoheader extends StatelessWidget {
   Infoheader({super.key, required this.userdata});

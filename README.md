@@ -1,4 +1,4 @@
-# activity_4
+# task6_socialmedia
 
 A new Flutter project.
 

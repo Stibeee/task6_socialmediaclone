@@ -1,6 +1,6 @@
-import 'package:activity_4/model/userdata.dart';
-import 'package:activity_4/model/userpost.dart';
-import 'package:activity_4/views/profile.view.dart';
+import 'package:task6_socialmedia/model/userdata.dart';
+import 'package:task6_socialmedia/model/userpost.dart';
+import 'package:task6_socialmedia/views/profile.view.dart';
 import 'package:flutter/material.dart';
 
 class Postlist extends StatefulWidget {

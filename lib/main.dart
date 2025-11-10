@@ -1,4 +1,4 @@
-import 'package:activity_4/auth/login.dart';
+import 'package:task6_socialmedia/auth/login.dart';
 import 'package:flutter/material.dart';
 
 void main() {

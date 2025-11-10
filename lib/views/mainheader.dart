@@ -1,4 +1,4 @@
-import 'package:activity_4/model/userdata.dart';
+import 'package:task6_socialmedia/model/userdata.dart';
 import 'package:flutter/material.dart';
 
 class Mainheader extends StatelessWidget {

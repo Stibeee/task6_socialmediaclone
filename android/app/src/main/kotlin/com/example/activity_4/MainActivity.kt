@@ -1,4 +1,4 @@
-package com.example.activity_4
+package com.example.task6_socialmedia
 
 import io.flutter.embedding.android.FlutterActivity
 

@@ -1,7 +1,7 @@
-import 'package:activity_4/model/account.dart';
-import 'package:activity_4/model/friend.dart';
-import 'package:activity_4/model/usercomment.dart';
-import 'package:activity_4/model/userpost.dart';
+import 'package:task6_socialmedia/model/account.dart';
+import 'package:task6_socialmedia/model/friend.dart';
+import 'package:task6_socialmedia/model/usercomment.dart';
+import 'package:task6_socialmedia/model/userpost.dart';
 
 class Userdata {
   List<Userpost> userList = [
